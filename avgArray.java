@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class avgArray {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
-        int n=sc.nextInt();
+        int n=sc.nextInt();                 //sc=o(1) tc=O(n)
         int[] arr=new int[n];
         int sum=0;
         System.out.println("array elements :");
